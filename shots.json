@@ -1,0 +1,6 @@
+{
+  "1-home.png": { "route": "#/", "size": "1280x720", "note": "cover — all 17 deals, best value first" },
+  "2-filters.png": { "route": "#/?disc=50", "size": "1280x720", "note": "discount filter 50%+ active, 6 deals shown" },
+  "3-deal.png": { "route": "#/deal/airpods-pro-3-bestbuy", "size": "1280x720", "note": "deal page with cross-store comparison" },
+  "4-phone.png": { "route": "#/", "size": "390x844", "note": "phone layout" }
+}
